@@ -17,4 +17,4 @@
     * [Arquivo.scs não encontrado](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
 * [Tutoriais](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
   * [Simulações](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
-    * [Simulação Remot](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
+    * [Simulação Remota](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
