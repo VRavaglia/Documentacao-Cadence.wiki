@@ -1,0 +1,1 @@
+Bem vindo a documentação feita para Cadence.
