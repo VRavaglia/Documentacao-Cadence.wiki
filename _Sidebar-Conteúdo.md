@@ -14,7 +14,7 @@
     * [ASSURAXX is not OK](https://github.com/VRavaglia/Documentacao-Cadence/wiki/ASSURAXX-is-not-OK)
   * [Erros no ADE](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
     * [Invalid command line option](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Invalid-Command-Line-Option)
-    * [Arquivo.scs não encontrado](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
+    * [Arquivo.scs não encontrado](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Arquivo.scs-N%C3%A3o-Encontrado)
 * [Tutoriais](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
   * [Simulações](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
     * [Simulação Remota](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
