@@ -8,7 +8,7 @@
   * [Ferramentas do Editor](https://github.com/VRavaglia/Documentacao-Cadence/wiki/In%C3%ADcio)
     * [Spectre](https://github.com/VRavaglia/Documentacao-Cadence/wiki/In%C3%ADcio)
   * [Ferramentas do Linux](https://github.com/VRavaglia/Documentacao-Cadence/wiki/In%C3%ADcio)
-    * [Screen](https://github.com/VRavaglia/Screen)
+    * [screen](https://github.com/VRavaglia/Screen)
 * [Erros e Possíveis Soluções](https://github.com/VRavaglia/Documentacao-Cadence/wiki/In%C3%ADcio)
   * [Erros de Inicialização](https://github.com/VRavaglia/Documentacao-Cadence/wiki/In%C3%ADcio)
     * [ASSURAXX is not OK](https://github.com/VRavaglia/Documentacao-Cadence/wiki/ASSURAXX-is-not-OK)
