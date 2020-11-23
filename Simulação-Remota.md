@@ -11,7 +11,7 @@
     $ cd pastaCadence/Sim/pastaProjeto/spectre/schematic/netlist
     ```
 4. Executar a simulação:
-    Isso é feito com o comando usado pelo ADE em uma simulação usando a interface gráfica. Para obter o comando exato para a sua simulação, primeiro faça uma simulação pelo ADE e procure no Log pelo comando chamado por ele para a execução do Spectre([spectre](https://github.com/VRavaglia/Documentacao-Cadence/wiki/spectre)).
+    Isso é feito com o comando usado pelo ADE em uma simulação usando a interface gráfica. Para obter o comando exato para a sua simulação, primeiro faça uma simulação pelo ADE e procure no Log pelo comando chamado por ele para a execução do Spectre ([spectre](https://github.com/VRavaglia/Documentacao-Cadence/wiki/spectre)).
     ```
     $ ~/cadence/Sim/pastaProjeto/spectre/schematic/netlist: spectre -64 input.scs +escchars +log ../psf/spectre.out +inter=mpsc +mpssession=spectre0_32109_1 -format psfbin +rtsf -raw ../psf +lqtimeout 900 -maxw 5 -maxn 5 +param /usr/local/Opus/user/AMS410/spectre/ams_range.lmts -env ade
     ```
