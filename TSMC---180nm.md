@@ -1,1 +1,1 @@
-1. Baixar os arquivos necessários: [exec_tsmc](/exec_tsmc "exec_tsmc").
+1. Baixar os arquivos necessários: [exec_tsmc](exec_tsmc "exec_tsmc").
