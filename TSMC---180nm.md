@@ -1,1 +1,1 @@
-1. Baixar os arquivos necessários: [exec_tsmc](exec_tsmc "exec_tsmc").
+1. Baixar os arquivos necessários: [exec_tsmc](https://github.com/VRavaglia/Documentacao-Cadence/blob/master/exec_tsmc "exec_tsmc") e [tsmc_installer](https://github.com/VRavaglia/Documentacao-Cadence/blob/master/tsmc_installer "tsmc_installer").
