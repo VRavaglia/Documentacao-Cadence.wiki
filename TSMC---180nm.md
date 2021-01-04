@@ -2,12 +2,12 @@
 
 2. Crie uma pasta para servir de raiz para o Cadence e coloque os arquivos baixados no item 1.
 
-3. Execute apenas da primeira vez, para que a tecnologia seja instalada localmente:
+3. Na pasta criada no item 2, execute apenas da primeira vez, para que a tecnologia seja instalada localmente:
 
   ```
   $source tsmc_installer
   ```
-4. Toda vez que for abrir o programa execute:
+4. Toda vez que for abrir o programa execute (ainda dentro da pasta criada):
 
   ```
   $source exec_tsmc
