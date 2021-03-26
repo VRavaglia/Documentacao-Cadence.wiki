@@ -17,6 +17,6 @@
     * [Arquivo.scs não encontrado](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Arquivo.scs-N%C3%A3o-Encontrado)
 * [Tutoriais](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
   * [Instalação de Processos](https://github.com/VRavaglia/Documentacao-Cadence/wiki/instalacao-processos)
-    * [TSMC - 180nm](https://github.com/VRavaglia/Documentacao-Cadence/wiki/tsmc180)
+    * [TSMC - 180nm](https://github.com/VRavaglia/Documentacao-Cadence/wiki/TSMC---180nm)
   * [Simulações](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
     * [Simulação Remota](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Simula%C3%A7%C3%A3o-Remota)
