@@ -14,4 +14,4 @@
 
 8. Vá em Options->Job Setup defina o método de distribuição como local e o número de "Jobs" como o número de núcleos que deverão ser utilizados.
 
-9. Finalmente, vá em Run->Single Run para iniciar a simulação
+9. Finalmente, vá em Run->Single Run para iniciar a simulação.
