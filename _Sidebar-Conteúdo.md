@@ -20,4 +20,4 @@
     * [TSMC - 180nm](https://github.com/VRavaglia/Documentacao-Cadence/wiki/TSMC---180nm)
   * [Simulações](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Home)
     * [Simulação Remota](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Simula%C3%A7%C3%A3o-Remota)
-    * [Simulação Paramétrica em Paralelo](https://github.com/VRavaglia/Documentacao-Cadence/wiki/simul_par)
+    * [Simulação Paramétrica em Paralelo](https://github.com/VRavaglia/Documentacao-Cadence/wiki/Simula%C3%A7%C3%A3o-Param%C3%A9trica-Paralela)
